@@ -1,0 +1,181 @@
+{
+  "users": [
+    {
+      "FullName": "karthik",
+      "UserName": "karthi_234",
+      "Email": "karthik@gmail.com",
+      "Password": "arun@123",
+      "createdAt": "2026-07-02T19:01:12.648Z",
+      "id": "x5hzXYCx7M4"
+    },
+    {
+      "FullName": "jaseel",
+      "UserName": "jasz_01",
+      "Email": "jasz@gmail.com",
+      "Password": "jasz@12345",
+      "createdAt": "2026-07-03T04:46:05.521Z",
+      "id": "ga-4P2GPl6E"
+    },
+    {
+      "FullName": "jaseel",
+      "UserName": "jasz_01",
+      "Email": "jasz@gmail.com",
+      "Password": "jasz@12345",
+      "createdAt": "2026-07-03T04:47:40.668Z",
+      "id": "qGXDk6Maals"
+    },
+    {
+      "FullName": "jaseel",
+      "UserName": "jasz_01",
+      "Email": "jasz@gmail.com",
+      "Password": "jasz@12345",
+      "createdAt": "2026-07-03T04:47:42.091Z",
+      "id": "AImY9x735Jg"
+    },
+    {
+      "FullName": "jaseel",
+      "UserName": "jasz_01",
+      "Email": "jasz@gmail.com",
+      "Password": "jasz@12345",
+      "createdAt": "2026-07-03T04:48:39.336Z",
+      "id": "UgYiSBou0eY"
+    },
+    {
+      "FullName": "jaseel",
+      "UserName": "jasz_01",
+      "Email": "jasz@gmail.com",
+      "Password": "jasz@12345",
+      "createdAt": "2026-07-03T04:48:40.836Z",
+      "id": "eNxnsj9Rvwo"
+    },
+    {
+      "FullName": "jaseel",
+      "UserName": "jasz_01",
+      "Email": "jasz@gmail.com",
+      "Password": "jasz@12345",
+      "createdAt": "2026-07-03T04:48:44.386Z",
+      "id": "DoRN2AeBxYQ"
+    },
+    {
+      "FullName": "KARTHIK AG",
+      "UserName": "karthik_21",
+      "Email": "karthik@gmail.com",
+      "Password": "name123",
+      "createdAt": "2026-07-03T04:49:38.680Z",
+      "id": "EowevmtWSxQ"
+    },
+    {
+      "FullName": "KARTHIK AG",
+      "UserName": "karthik_21",
+      "Email": "karthik@gmail.com",
+      "Password": "name123",
+      "createdAt": "2026-07-03T04:49:59.878Z",
+      "id": "lpZNuPIuWHQ"
+    },
+    {
+      "FullName": "KARTHIK AG",
+      "UserName": "karthik_21",
+      "Email": "karthik@gmail.com",
+      "Password": "name123",
+      "createdAt": "2026-07-03T04:57:15.880Z",
+      "id": "KJySTGs4D58"
+    },
+    {
+      "FullName": "KARTHIK AG",
+      "UserName": "karthik_234",
+      "Email": "karthik@gmail.com",
+      "Password": "karthik@1234",
+      "createdAt": "2026-07-03T04:58:33.806Z",
+      "id": "wq9BKzeaAk4"
+    },
+    {
+      "FullName": "varun",
+      "UserName": "varun_123",
+      "Email": "varun@gmail.com",
+      "Password": "varun@123",
+      "createdAt": "2026-07-03T05:00:26.710Z",
+      "id": "Xw8eTW0Myho"
+    },
+    {
+      "FullName": "varun",
+      "UserName": "varun_123",
+      "Email": "varun@gmail.com",
+      "Password": "varun@1234",
+      "createdAt": "2026-07-03T05:02:01.200Z",
+      "id": "gBJ2YZe7T-U"
+    },
+    {
+      "FullName": "varun",
+      "UserName": "varun_123",
+      "Email": "varun@gmail.com",
+      "Password": "varun@1234",
+      "createdAt": "2026-07-03T05:03:48.767Z",
+      "id": "odLG0lN3Ia4"
+    },
+    {
+      "FullName": "varun",
+      "UserName": "varun_123",
+      "Email": "varun@gmail.com",
+      "Password": "varun@123",
+      "createdAt": "2026-07-03T05:05:40.105Z",
+      "id": "4R-vXjxQTtE"
+    },
+    {
+      "FullName": "Bell Wilkerson",
+      "UserName": "tocefyha",
+      "Email": "segysifi@mailinator.com",
+      "Password": "Pa$$w0rd!",
+      "createdAt": "2026-07-03T05:22:36.609Z",
+      "id": "sCZ86HuxQjg"
+    },
+    {
+      "FullName": "Jerry Hawkins",
+      "UserName": "fukuh",
+      "Email": "jebadatum@mailinator.com",
+      "Password": "Pa$$w0rd!",
+      "createdAt": "2026-07-03T05:23:09.922Z",
+      "id": "i3vsdtpDITg"
+    },
+    {
+      "FullName": "Amery Cardenas",
+      "UserName": "byqamypojy",
+      "Email": "qimojyraxy@mailinator.com",
+      "Password": "Pa$$w0rd!",
+      "createdAt": "2026-07-03T05:23:28.897Z",
+      "id": "Tvb-tQzcojQ"
+    },
+    {
+      "FullName": "Jaden Mccarthy",
+      "UserName": "vawubikog",
+      "Email": "feva@mailinator.com",
+      "Password": "Pa$$w0rd!",
+      "createdAt": "2026-07-03T05:24:19.444Z",
+      "id": "XA48VCEX2Es"
+    },
+    {
+      "FullName": "Sage Prince",
+      "UserName": "jeseg",
+      "Email": "syjazulah@mailinator.com",
+      "Password": "Pa$$w0rd!",
+      "createdAt": "2026-07-03T06:00:21.661Z",
+      "id": "NXglJ07eBJc"
+    },
+    {
+      "FullName": "Tara Phillips",
+      "UserName": "hajyzutag",
+      "Email": "xafut@mailinator.com",
+      "Password": "Pa$$w0rd!",
+      "createdAt": "2026-07-03T06:04:54.543Z",
+      "id": "_SOP0ZVVbEY"
+    },
+    {
+      "FullName": "Ezra Duran",
+      "UserName": "vojuf",
+      "Email": "qaxy@mailinator.com",
+      "Password": "Pa$$w0rd!",
+      "createdAt": "2026-07-03T06:05:31.448Z",
+      "id": "X7RZAsovPDM"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
