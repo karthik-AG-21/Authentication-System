@@ -1,6 +1,9 @@
 import { BrowserRouter, Route,  Routes } from "react-router-dom";
 import Register from "./pages/Register";
 import Login from "./pages/Login";
+import Dashboard from "./pages/Dashboard";
+import { ToastContainer } from "react-toastify";
+import ProtectedRoute from "./routes/protectedRoute";
 
 
 function App() {
@@ -13,8 +16,17 @@ function App() {
         <Routes>
           <Route path="/" element={<Register />} />
           <Route path="/login" element={<Login />} />
+
+          <Route path="/Dashboard" 
+          element={
+          <ProtectedRoute>
+            <Dashboard />
+          </ProtectedRoute>} />
+
         </Routes>
       </BrowserRouter>
+
+      <ToastContainer />
     </>
   )
 
